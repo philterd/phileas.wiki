@@ -1,7 +1,3 @@
----
-description: Describes Philter's Age filter.
----
-
 # Ages
 
 ## Filter
